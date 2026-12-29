@@ -36,11 +36,14 @@ This action requires:
 ```yaml
 jobs:
   job_id:
+    runs-on: ubuntu-latest
     permissions:
       contents: 'read'
       id-token: 'write'
 
     steps:
+    - uses: 'actions/checkout@v7'
+
     - id: 'auth'
       uses: 'google-github-actions/auth@v3'
       with:
@@ -153,11 +156,14 @@ See [usage](https://github.com/google-github-actions/auth#usage) for more detail
 ```yaml
 jobs:
   job_id:
+    runs-on: ubuntu-latest
     permissions:
       contents: 'read'
       id-token: 'write'
 
     steps:
+    - uses: 'actions/checkout@v7'
+
     - id: 'auth'
       uses: 'google-github-actions/auth@v3'
       with:
@@ -176,7 +182,10 @@ jobs:
 ```yaml
 jobs:
   job_id:
+    runs-on: ubuntu-latest
     steps:
+    - uses: 'actions/checkout@v7'
+
     - id: 'auth'
       uses: 'google-github-actions/auth@v3'
       with:
